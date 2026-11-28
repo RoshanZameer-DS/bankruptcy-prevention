@@ -32,6 +32,8 @@ python src/train.py
 streamlit run app/streamlit_app.py
 ```
 
+With Docker: `docker build -t bankruptcy-app . && docker run -p 8501:8501 bankruptcy-app` (then open http://localhost:8501).
+
 Tests: `pip install -r requirements-dev.txt && pytest`
 
 ## Layout
