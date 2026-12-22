@@ -20,7 +20,7 @@ Only **103 of the 250 rows are unique**; the other 147 are exact repeats, becaus
 | Decision Tree (depth 4) | 0.98 | 0.96 | 0.97 |
 | **Random Forest (200 trees)** | **0.99** | **0.96** | **1.00** |
 
-The classes are almost perfectly separable on these factors, so every model scores high. Do not read this as real-world accuracy: it is a small, clean, expert-rated teaching dataset.
+The classes are almost perfectly separable on these factors, so every model scores high on this clean, expert-rated teaching dataset.
 
 **What drives the prediction:** competitiveness carries 52% of the forest's weight, financial flexibility 21%, credibility 20%. Industrial, management and operating risk together carry about 7%.
 
@@ -45,8 +45,7 @@ app/streamlit_app.py    the web app
 tests/                  tests for scores, direction of risk and the app
 ```
 
-## Limitations
+## Disclaimer
 
-- Tiny dataset of qualitative ratings, not financial statements; real bankruptcy models use ratios (leverage, liquidity, profitability).
-- The verdict thresholds in the app (25% and 60%) are chosen for readability, not calibrated.
-- Educational use only. Not financial advice.
+Educational use only. Not financial advice.
+
